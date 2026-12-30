@@ -5,7 +5,7 @@ using System.Text;
 using System.Threading.Tasks;
 namespace LanguageTreeApp.Models;
 
-public sealed class LanguageNode
+public sealed class LanguageNode //24
 {
     public string Id { get; set; } = "";
     public string ParentId { get; set; } = "";
@@ -17,14 +17,14 @@ public sealed class LanguageNode
     public string Speakers { get; set; } = "";
     public string Age { get; set; } = "";
     public string WritingSystem { get; set; } = "";
-    public string Alphabet { get; set; } = "";
+    public string Alphabet { get; set; } = ""; //нет в макросемьях 
     public string Grammar { get; set; } = "";
     public string Phonology { get; set; } = "";
-    public string Examples { get; set; } = "";
+    public string Examples { get; set; } = ""; //для семей - языки, для языков - слова
     public string WikipediaUrl { get; set; } = "";
-    public string SourceUrl { get; set; } = "";
+    public string SourceUrl { get; set; } = ""; //интересное
 
-    public string Notes { get; set; } = "";
+    public string Notes { get; set; } = ""; //интесное
 
     public string Status { get; set; } = "";
 
@@ -34,9 +34,11 @@ public sealed class LanguageNode
 
     public string Collapse { get; set; } = "";
 
-    public string Quantity { get; set; } = "";
+    public string Quantity { get; set; } = ""; //колво языков
 
     public string Familiar { get; set; } = "";
+
+    public string References { get; set } = ""; //glottolog
 
     public List<string> ChildIds { get; set; } = new();
 
