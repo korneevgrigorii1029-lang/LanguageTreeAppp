@@ -59,7 +59,7 @@ public sealed class HomePage : ContentPage
 
         var note = new Label
         {
-            Text = "Откройте макросемью, чтобы просмотреть описание и перейти к дочерним элементам.",
+            Text = "Откройте семью, чтобы просмотреть описание и перейти к дочерним элементам.",
             FontSize = 14,
             TextColor = Color.FromArgb("#5C667A")
         };
