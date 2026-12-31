@@ -344,7 +344,7 @@ public static class LanguageTreeData
             Collapse = collapse,
             Quantity = quantity,
             Familiar = familiar,
-            references = references
+            References = references
         };
     }
 
