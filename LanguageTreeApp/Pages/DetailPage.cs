@@ -78,13 +78,13 @@ public sealed class DetailPage : ContentPage, IQueryAttributable
         });
 
         AddField("Описание", node.Description);
-        AddField("География", node.Area);
+        AddField("Распространение", node.Area);
         AddField("Количество носителей", node.Speakers);
-        AddField("Возраст и история", node.Age);
+        AddField("Возраст/период распада", node.Age);
         AddField("Письменность", node.WritingSystem);
-        AddField("Алфавит", node.Alphabet);
+        AddField("Характеристики алфавита", node.Alphabet);
         AddField("Грамматика", node.Grammar);
-        AddField("Фонология", node.Phonology);
+        AddField("Фонетика", node.Phonology);
         AddField("Примеры", node.Examples);
         AddField("Примечания", node.Notes);
         AddField("Автор гипотезы", node.Author);
@@ -95,6 +95,7 @@ public sealed class DetailPage : ContentPage, IQueryAttributable
         
         AddLinkButton("Открыть Википедию", node.WikipediaUrl);
         AddLinkButton("Открыть источник", node.SourceUrl);
+        AddLinkButton("Открыть Глоттолог", node.References);
 
         var children = _treeService.GetChildren(node.Id);
 
